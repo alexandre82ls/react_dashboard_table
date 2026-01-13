@@ -1,0 +1,191 @@
+@import "../../styles/variables.scss";
+
+
+//horizontal overflow table
+.css-1rtad1{
+  position: relative!important;
+}
+
+//auto height table
+div.MuiDataGrid-filler.css-8yphpr{
+  height: auto!important;
+}
+
+.dataTable {
+  width: 100%;
+  background: $light-white;
+  padding: 10px;
+  gap: 5px;
+
+  @media (max-width: 768px) {
+    padding: 5px;
+  }
+  @media (max-width: 480px) {
+    padding: 2px;
+  }
+
+  //Table header color
+  .css-n3fyjk-MuiDataGrid-root .MuiDataGrid-container--top [role=row],
+  .css-n3fyjk-MuiDataGrid-root .MuiDataGrid-container--bottom [role=row] {
+    background: $light-white;
+  }
+}
+
+//Font size datatable
+.css-3eek4p-MuiDataGrid-main,
+.css-12wnr2w-MuiButtonBase-root {
+  @media (max-width: 1100px) {
+    font-size: 0.8rem;
+  }
+
+  @media (max-width: 900px) {
+    font-size: 0.7rem;
+  }
+}
+
+//New Filters Table
+.custom-filter-form {
+  position: absolute;
+  z-index: 9999;
+  top: 0;
+  margin-top: 1%;
+  margin-left: 34%;
+  padding: 5px;
+  background-color: $main-color;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  @media (max-width: 1400px) {
+    margin-left: 20%;
+    padding: 4px;
+  }
+  @media (max-width: 1200px) {
+    margin-left: 15%;
+    padding: 2px;
+  }
+  @media (max-width: 900px) {
+    padding: 0;
+    margin-left: 140px;
+  }
+  @media (max-width: 600px) {
+    margin-top: 10%;
+    margin-left: 4%;
+  }
+  @media (max-width: 480px) {
+    margin-top: 2%;
+    margin-left: -10%;
+    width: 80%;
+    align-items: flex-start; /* Alinear elementos al inicio */
+  }
+}
+
+//And // or
+.custom-paper {
+  padding: 1px;
+  label {
+    color: black;
+    margin-left: 9px;
+    font-weight: 500;
+    @media (max-width: 1200px) {
+      margin-left: 1px;
+      font-size: 13px;
+    }
+    @media (max-width: 900px) {
+      font-size: 9px;
+    }
+    @media (max-width: 700px) {
+      font-size: 7px;
+      margin-left: 0px;
+    }
+    @media (max-width: 600px) {
+      font-size: 6px;
+      margin-left: 0px;
+    }
+  }
+}
+
+.custom-filter-form-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  @media (max-width: 900px) {
+    font-size: 0.500rem;
+    justify-content: start;
+  }
+}
+
+//ADD, CLOSE ALL, X buttons.
+.custom-add-button,
+.custom-close-all-button,
+.custom-close-filter-button {
+  background-color: $blue-color;
+  color: $main-color;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  margin: 0 4px;
+  transition: background-color 0.5s ease;
+  @media (max-width: 1200px) {
+    font-size: 0.700rem;
+    padding: 6px 6px;
+  }
+  @media (max-width: 900px) {
+    font-size: 0.500rem;
+    padding: 5px 5px;
+  }
+  @media (max-width: 700px) {
+    font-size: 0.400rem;
+    padding: 2px 2px;
+  }
+  @media (max-width: 480px) {
+    width: 60%;
+    margin-bottom: 4px;
+  }
+}
+
+.custom-close-filter-button {
+  @media (max-width: 480px) {
+    width: 20%;
+  }
+}
+
+.custom-add-button:hover,
+.custom-close-button:hover,
+.custom-close-filter-button:hover {
+  background-color: #1565c0;
+}
+
+.custom-columns-select,
+.custom-operator-select,
+.custom-value-input {
+  border: 1px solid #5f5f5f;
+  border-radius: 4px;
+  padding: 6px 12px;
+  margin: 0 4px;
+  font-size: 0.875rem;
+  width: auto;
+  @media (max-width: 1200px) {
+    font-size: 0.700rem;
+    padding: 4px 6px;
+  }
+  @media (max-width: 900px) {
+    font-size: 0.500rem;
+    padding: 2px 4px;
+  }
+  @media (max-width: 700px) {
+    font-size: 0.400rem;
+    padding: 2px 4px;
+  }
+  @media (max-width: 480px) {
+    font-size: 0.400rem;
+    padding: 0;
+    width: 95%;
+    margin-bottom: 4px;
+  }
+}

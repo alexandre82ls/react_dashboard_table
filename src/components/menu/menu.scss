@@ -1,0 +1,35 @@
+@import "../../styles/variables.scss";
+
+
+// Dashboard (div1)
+.menu{
+    display: flex;
+    flex-direction: column;
+        
+    //Title dashboard
+    .title{
+        font-size: 12px;
+        font-weight: 200;
+        color: $soft-color;
+        text-transform: uppercase;
+    }
+
+    //Items dashboard
+    .listItem{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        padding: 10px;
+
+        &:hover{
+            background-color: $soft-bg;
+        }
+
+        @media (max-width: 800px) {
+            display: flex;
+            align-items: center;
+            gap: 0px;
+            padding: 0px;
+            }
+    }
+}

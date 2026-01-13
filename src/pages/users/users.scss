@@ -1,0 +1,44 @@
+//Dashboard
+.menuContainer {
+  @media (max-width: 480px) {
+    font-size: 12px;
+    height: 40px;
+  }
+
+  a {
+    @media (max-width: 480px) {
+      font-size: 10px;
+    }
+  }
+}
+
+/* Config Grid for entire page */
+.parent {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(12, 1fr);
+  grid-column-gap: 20px;
+  grid-row-gap: 0px;
+
+  @media (max-width: 600px) {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr;
+        gap: 10px;
+  }
+}
+
+//Table
+.div2 {
+  grid-area: 1 / 1 / 13 / 9;
+
+  @media (max-width: 600px) {
+    grid-row: 3;
+  }
+}
+
+//Change all the page(navbar,search,table,filters) to 1 column
+.container {
+  @media (max-width: 600px) {
+      display: block !important;
+  }
+}
